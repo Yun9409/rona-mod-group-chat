@@ -1,0 +1,18 @@
+{
+  "schemaVersion": "1.0",
+  "id": "rona-mod-group-chat",
+  "name": "그룹 대화",
+  "version": "1.0.0",
+  "tagline": "다중 캐릭터 그룹 대화 · 세계관 · 화자별 낭독",
+  "description": "다중 캐릭터 그룹 대화방, 공유 세계관 및 로어북 편집, 발언 순서 라우팅과 화자별 자동·수동 음성 낭독 모듈",
+  "icon": "users",
+  "accent": "#EC4899",
+  "category": "creative",
+  "installKind": "miniapp",
+  "entry": "index.html",
+  "mode": "slot-override",
+  "slot": "group_chat",
+  "repo": "Yun9409/rona-mod-group-chat",
+  "minBridgeVersion": "1.5.0",
+  "permissions": ["group_chat", "characters", "llm", "voice", "audio", "memories", "ui"]
+}
